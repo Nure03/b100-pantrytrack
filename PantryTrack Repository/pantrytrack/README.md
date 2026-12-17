@@ -102,6 +102,8 @@ pantrytrack/
     parcels.csv            84 parcels issued since 30 November 2026
     parcel-lines.csv       the items inside each parcel
     waste.csv              stock written off since 30 November 2026
+  tools/
+    makesample.py          rebuilds the sample data by simulating six weeks
   tests/
     helpers.py             shared test data
     testmodels.py          date rules, parcel sizes, weekly limit, CSV rows
@@ -115,6 +117,12 @@ pantrytrack/
 ## Data files
 
 All files are UTF-8 CSV with a header row and ISO dates (YYYY-MM-DD). They can be opened in any spreadsheet program, but edit them with care: the program checks every row when it starts and will name the file and line of any value it cannot read.
+
+The sample data is invented for demonstration. It was produced by running the program's own functions over a simulated six weeks of donations and collections, and it can be rebuilt exactly (fixed random seed) with:
+
+```bash
+python -m tools.makesample
+```
 
 
 ## Running the tests
