@@ -104,6 +104,7 @@ pantrytrack/
     waste.csv              stock written off since 30 November 2026
   tools/
     makesample.py          rebuilds the sample data by simulating six weeks
+    fefofifo.py            compares FEFO with FIFO allocation on the simulation
   tests/
     helpers.py             shared test data
     testmodels.py          date rules, parcel sizes, weekly limit, CSV rows
@@ -124,6 +125,20 @@ The sample data is invented for demonstration. It was produced by running the pr
 python -m tools.makesample
 ```
 
+## Why FEFO?
+
+`tools/fefofifo.py` runs the same simulated six weeks twice for each of 30 random seeds: once with PantryTrack's First Expired, First Out allocation and once with an inventory that hands out the oldest delivery first (FIFO).
+
+```bash
+python -m tools.fefofifo --runs 30
+```
+
+```text
+rule   issued  wasted  waste %    sd
+FEFO     2118     296     12.2   2.2
+FIFO     2109     370     14.9   2.2
+FEFO wasted less food in 30 of 30 runs
+```
 
 ## Running the tests
 
