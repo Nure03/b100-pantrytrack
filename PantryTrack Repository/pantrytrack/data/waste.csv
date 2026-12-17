@@ -1,0 +1,28 @@
+batch_id,item,category,quantity,written_off
+B0006,Bread rolls 6 pack,bakery,13,2026-12-02
+B0013,Milk 1 L,dairy,4,2026-12-07
+B0021,Bread rolls 6 pack,bakery,2,2026-12-07
+B0031,Beef mince 500 g,meat,9,2026-12-07
+B0001,Natural yoghurt 500 g,dairy,16,2026-12-09
+B0002,Milk 1 L,dairy,4,2026-12-09
+B0014,Natural yoghurt 500 g,dairy,12,2026-12-09
+B0030,Natural yoghurt 500 g,dairy,9,2026-12-09
+B0032,Milk 1 L,dairy,15,2026-12-09
+B0036,Bread rolls 6 pack,bakery,13,2026-12-09
+B0042,Milk 1 L,dairy,13,2026-12-09
+B0043,Milk 1 L,dairy,16,2026-12-09
+B0040,Natural yoghurt 500 g,dairy,5,2026-12-11
+B0050,Wholemeal loaf,bakery,4,2026-12-11
+B0060,Wholemeal loaf,bakery,4,2026-12-14
+B0070,Wholemeal loaf,bakery,1,2026-12-16
+B0079,Bread rolls 6 pack,bakery,11,2026-12-18
+B0089,Wholemeal loaf,bakery,2,2026-12-21
+B0099,Bread rolls 6 pack,bakery,25,2026-12-21
+B0128,Bread rolls 6 pack,bakery,1,2026-12-30
+B0127,Milk 1 L,dairy,6,2027-01-01
+B0137,Wholemeal loaf,bakery,7,2027-01-01
+B0124,Natural yoghurt 500 g,dairy,8,2027-01-04
+B0147,Wholemeal loaf,bakery,5,2027-01-04
+B0157,Bread rolls 6 pack,bakery,24,2027-01-04
+B0076,Cheddar 200 g,dairy,9,2027-01-08
+B0096,Cheddar 200 g,dairy,15,2027-01-08

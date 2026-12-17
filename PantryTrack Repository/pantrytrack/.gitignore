@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.tmp
+.coverage
+htmlcov/
+data/backups/
+data/reports/

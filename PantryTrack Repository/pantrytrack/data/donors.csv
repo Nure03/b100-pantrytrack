@@ -1,0 +1,6 @@
+donor_id,name,kind,items_donated,last_donation
+D001,Neighbourhood Supermarket,supermarket,1263,2027-01-08
+D002,Corner Bakery,bakery,410,2027-01-08
+D003,Havel Valley Farm,farm,300,2027-01-06
+D004,Private donations,individual,495,2027-01-08
+D005,Market Hall Grocer,supermarket,199,2026-12-04

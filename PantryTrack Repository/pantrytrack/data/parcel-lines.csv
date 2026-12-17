@@ -1,0 +1,525 @@
+parcel_id,batch_id,item,category,quantity
+P0001,B0007,Carrots 1 kg,produce,4
+P0001,B0006,Bread rolls 6 pack,bakery,2
+P0001,B0012,Natural yoghurt 500 g,dairy,2
+P0001,B0009,Porridge oats 500 g,dry,4
+P0001,B0005,Chopped tomatoes 400 g,tinned,4
+P0002,B0007,Carrots 1 kg,produce,8
+P0002,B0006,Bread rolls 6 pack,bakery,4
+P0002,B0012,Natural yoghurt 500 g,dairy,4
+P0002,B0009,Porridge oats 500 g,dry,8
+P0002,B0005,Chopped tomatoes 400 g,tinned,8
+P0003,B0007,Carrots 1 kg,produce,11
+P0003,B0006,Bread rolls 6 pack,bakery,6
+P0003,B0012,Natural yoghurt 500 g,dairy,6
+P0003,B0004,Red lentils 500 g,dry,8
+P0003,B0008,Vegetable soup 400 g,tinned,12
+P0004,B0006,Bread rolls 6 pack,bakery,1
+P0004,B0012,Natural yoghurt 500 g,dairy,1
+P0004,B0010,Vegetable soup 400 g,tinned,2
+P0005,B0006,Bread rolls 6 pack,bakery,3
+P0005,B0010,Vegetable soup 400 g,tinned,4
+P0005,B0003,Baked beans 415 g,tinned,2
+P0006,B0028,Bananas,produce,2
+P0006,B0021,Bread rolls 6 pack,bakery,1
+P0006,B0012,Natural yoghurt 500 g,dairy,1
+P0006,B0017,Chicken thighs 500 g,meat,1
+P0006,B0019,Rice 1 kg,dry,2
+P0006,B0023,Vegetable soup 400 g,tinned,2
+P0007,B0028,Bananas,produce,10
+P0007,B0021,Bread rolls 6 pack,bakery,5
+P0007,B0011,Milk 1 L,dairy,5
+P0007,B0017,Chicken thighs 500 g,meat,5
+P0007,B0019,Rice 1 kg,dry,10
+P0007,B0023,Vegetable soup 400 g,tinned,2
+P0007,B0025,Chickpeas 400 g,tinned,8
+P0008,B0028,Bananas,produce,3
+P0008,B0022,Bananas,produce,3
+P0008,B0021,Bread rolls 6 pack,bakery,3
+P0008,B0011,Milk 1 L,dairy,3
+P0008,B0019,Rice 1 kg,dry,6
+P0008,B0025,Chickpeas 400 g,tinned,3
+P0008,B0018,Baked beans 415 g,tinned,3
+P0009,B0022,Bananas,produce,4
+P0009,B0021,Bread rolls 6 pack,bakery,2
+P0009,B0011,Milk 1 L,dairy,2
+P0009,B0017,Chicken thighs 500 g,meat,2
+P0009,B0024,Red lentils 500 g,dry,4
+P0009,B0018,Baked beans 415 g,tinned,4
+P0010,B0041,Bananas,produce,6
+P0010,B0021,Bread rolls 6 pack,bakery,3
+P0010,B0011,Milk 1 L,dairy,3
+P0010,B0017,Chicken thighs 500 g,meat,3
+P0010,B0038,Porridge oats 500 g,dry,6
+P0010,B0033,Chopped tomatoes 400 g,tinned,6
+P0011,B0041,Bananas,produce,3
+P0011,B0022,Bananas,produce,1
+P0011,B0021,Bread rolls 6 pack,bakery,2
+P0011,B0017,Chicken thighs 500 g,meat,2
+P0011,B0038,Porridge oats 500 g,dry,4
+P0011,B0033,Chopped tomatoes 400 g,tinned,4
+P0012,B0022,Bananas,produce,8
+P0012,B0021,Bread rolls 6 pack,bakery,4
+P0012,B0013,Milk 1 L,dairy,4
+P0012,B0017,Chicken thighs 500 g,meat,4
+P0012,B0037,Rice 1 kg,dry,8
+P0012,B0033,Chopped tomatoes 400 g,tinned,1
+P0012,B0035,Vegetable soup 400 g,tinned,7
+P0013,B0022,Bananas,produce,5
+P0013,B0029,Bananas,produce,7
+P0013,B0021,Bread rolls 6 pack,bakery,6
+P0013,B0013,Milk 1 L,dairy,6
+P0013,B0017,Chicken thighs 500 g,meat,2
+P0013,B0031,Beef mince 500 g,meat,4
+P0013,B0037,Rice 1 kg,dry,5
+P0013,B0024,Red lentils 500 g,dry,7
+P0013,B0035,Vegetable soup 400 g,tinned,3
+P0013,B0018,Baked beans 415 g,tinned,3
+P0013,B0016,Chopped tomatoes 400 g,tinned,6
+P0014,B0029,Bananas,produce,2
+P0014,B0027,Potatoes 2 kg,produce,2
+P0014,B0021,Bread rolls 6 pack,bakery,2
+P0014,B0013,Milk 1 L,dairy,2
+P0014,B0031,Beef mince 500 g,meat,2
+P0014,B0020,Red lentils 500 g,dry,4
+P0014,B0016,Chopped tomatoes 400 g,tinned,4
+P0015,B0048,Bananas,produce,4
+P0015,B0036,Bread rolls 6 pack,bakery,2
+P0015,B0002,Milk 1 L,dairy,2
+P0015,B0045,Porridge oats 500 g,dry,4
+P0015,B0054,Baked beans 415 g,tinned,4
+P0016,B0048,Bananas,produce,8
+P0016,B0036,Bread rolls 6 pack,bakery,4
+P0016,B0002,Milk 1 L,dairy,4
+P0016,B0045,Porridge oats 500 g,dry,8
+P0016,B0054,Baked beans 415 g,tinned,6
+P0016,B0047,Chickpeas 400 g,tinned,2
+P0017,B0048,Bananas,produce,6
+P0017,B0051,Carrots 1 kg,produce,6
+P0017,B0036,Bread rolls 6 pack,bakery,6
+P0017,B0002,Milk 1 L,dairy,6
+P0017,B0045,Porridge oats 500 g,dry,3
+P0017,B0046,Rice 1 kg,dry,9
+P0017,B0047,Chickpeas 400 g,tinned,12
+P0018,B0051,Carrots 1 kg,produce,2
+P0018,B0036,Bread rolls 6 pack,bakery,1
+P0018,B0002,Milk 1 L,dairy,1
+P0018,B0046,Rice 1 kg,dry,2
+P0018,B0047,Chickpeas 400 g,tinned,2
+P0019,B0051,Carrots 1 kg,produce,6
+P0019,B0036,Bread rolls 6 pack,bakery,3
+P0019,B0046,Rice 1 kg,dry,6
+P0019,B0047,Chickpeas 400 g,tinned,1
+P0019,B0016,Chopped tomatoes 400 g,tinned,1
+P0019,B0003,Baked beans 415 g,tinned,4
+P0020,B0051,Carrots 1 kg,produce,1
+P0020,B0056,Bananas,produce,1
+P0020,B0050,Wholemeal loaf,bakery,1
+P0020,B0040,Natural yoghurt 500 g,dairy,1
+P0020,B0063,Pasta 500 g,dry,2
+P0020,B0064,Chickpeas 400 g,tinned,2
+P0021,B0056,Bananas,produce,10
+P0021,B0050,Wholemeal loaf,bakery,5
+P0021,B0040,Natural yoghurt 500 g,dairy,5
+P0021,B0063,Pasta 500 g,dry,4
+P0021,B0053,Rice 1 kg,dry,6
+P0021,B0064,Chickpeas 400 g,tinned,10
+P0022,B0056,Bananas,produce,6
+P0022,B0050,Wholemeal loaf,bakery,3
+P0022,B0040,Natural yoghurt 500 g,dairy,3
+P0022,B0053,Rice 1 kg,dry,2
+P0022,B0057,Porridge oats 500 g,dry,4
+P0022,B0064,Chickpeas 400 g,tinned,1
+P0022,B0003,Baked beans 415 g,tinned,5
+P0023,B0056,Bananas,produce,3
+P0023,B0055,Carrots 1 kg,produce,1
+P0023,B0050,Wholemeal loaf,bakery,2
+P0023,B0040,Natural yoghurt 500 g,dairy,2
+P0023,B0057,Porridge oats 500 g,dry,4
+P0023,B0003,Baked beans 415 g,tinned,4
+P0024,B0055,Carrots 1 kg,produce,6
+P0024,B0060,Wholemeal loaf,bakery,3
+P0024,B0044,Natural yoghurt 500 g,dairy,3
+P0024,B0073,Pasta 500 g,dry,6
+P0024,B0071,Vegetable soup 400 g,tinned,6
+P0025,B0055,Carrots 1 kg,produce,3
+P0025,B0027,Potatoes 2 kg,produce,1
+P0025,B0060,Wholemeal loaf,bakery,2
+P0025,B0073,Pasta 500 g,dry,2
+P0025,B0057,Porridge oats 500 g,dry,2
+P0025,B0071,Vegetable soup 400 g,tinned,2
+P0025,B0067,Chickpeas 400 g,tinned,2
+P0026,B0027,Potatoes 2 kg,produce,8
+P0026,B0060,Wholemeal loaf,bakery,4
+P0026,B0044,Natural yoghurt 500 g,dairy,4
+P0026,B0052,Rice 1 kg,dry,6
+P0026,B0020,Red lentils 500 g,dry,2
+P0026,B0067,Chickpeas 400 g,tinned,8
+P0027,B0027,Potatoes 2 kg,produce,4
+P0027,B0061,Apples 1 kg,produce,8
+P0027,B0060,Wholemeal loaf,bakery,6
+P0027,B0044,Natural yoghurt 500 g,dairy,5
+P0027,B0034,Cheddar 200 g,dairy,1
+P0027,B0020,Red lentils 500 g,dry,6
+P0027,B0039,Rice 1 kg,dry,6
+P0027,B0067,Chickpeas 400 g,tinned,10
+P0027,B0072,Chickpeas 400 g,tinned,2
+P0028,B0061,Apples 1 kg,produce,4
+P0028,B0060,Wholemeal loaf,bakery,2
+P0028,B0034,Cheddar 200 g,dairy,2
+P0028,B0039,Rice 1 kg,dry,2
+P0028,B0072,Chickpeas 400 g,tinned,4
+P0029,B0061,Apples 1 kg,produce,4
+P0029,B0070,Wholemeal loaf,bakery,2
+P0029,B0034,Cheddar 200 g,dairy,2
+P0029,B0075,Chicken thighs 500 g,meat,2
+P0029,B0074,Pasta 500 g,dry,4
+P0029,B0081,Chopped tomatoes 400 g,tinned,4
+P0030,B0061,Apples 1 kg,produce,8
+P0030,B0070,Wholemeal loaf,bakery,4
+P0030,B0034,Cheddar 200 g,dairy,4
+P0030,B0074,Pasta 500 g,dry,5
+P0030,B0077,Pasta 500 g,dry,3
+P0030,B0081,Chopped tomatoes 400 g,tinned,5
+P0030,B0082,Chopped tomatoes 400 g,tinned,3
+P0031,B0061,Apples 1 kg,produce,11
+P0031,B0068,Apples 1 kg,produce,1
+P0031,B0070,Wholemeal loaf,bakery,6
+P0031,B0034,Cheddar 200 g,dairy,6
+P0031,B0075,Chicken thighs 500 g,meat,6
+P0031,B0077,Pasta 500 g,dry,10
+P0031,B0082,Chopped tomatoes 400 g,tinned,7
+P0031,B0072,Chickpeas 400 g,tinned,2
+P0031,B0078,Chickpeas 400 g,tinned,3
+P0032,B0068,Apples 1 kg,produce,2
+P0032,B0070,Wholemeal loaf,bakery,1
+P0032,B0034,Cheddar 200 g,dairy,1
+P0032,B0075,Chicken thighs 500 g,meat,1
+P0032,B0078,Chickpeas 400 g,tinned,2
+P0033,B0068,Apples 1 kg,produce,6
+P0033,B0070,Wholemeal loaf,bakery,3
+P0033,B0078,Chickpeas 400 g,tinned,6
+P0034,B0068,Apples 1 kg,produce,1
+P0034,B0065,Onions 1 kg,produce,1
+P0034,B0079,Bread rolls 6 pack,bakery,1
+P0034,B0034,Cheddar 200 g,dairy,1
+P0034,B0084,Chicken thighs 500 g,meat,1
+P0034,B0091,Rice 1 kg,dry,2
+P0034,B0085,Chopped tomatoes 400 g,tinned,2
+P0035,B0065,Onions 1 kg,produce,10
+P0035,B0079,Bread rolls 6 pack,bakery,5
+P0035,B0034,Cheddar 200 g,dairy,3
+P0035,B0069,Cheddar 200 g,dairy,2
+P0035,B0084,Chicken thighs 500 g,meat,5
+P0035,B0091,Rice 1 kg,dry,2
+P0035,B0088,Red lentils 500 g,dry,8
+P0035,B0085,Chopped tomatoes 400 g,tinned,6
+P0035,B0093,Chickpeas 400 g,tinned,4
+P0036,B0065,Onions 1 kg,produce,6
+P0036,B0079,Bread rolls 6 pack,bakery,3
+P0036,B0069,Cheddar 200 g,dairy,3
+P0036,B0088,Red lentils 500 g,dry,6
+P0036,B0093,Chickpeas 400 g,tinned,2
+P0036,B0092,Baked beans 415 g,tinned,4
+P0037,B0066,Onions 1 kg,produce,4
+P0037,B0079,Bread rolls 6 pack,bakery,2
+P0037,B0069,Cheddar 200 g,dairy,2
+P0037,B0084,Chicken thighs 500 g,meat,2
+P0037,B0088,Red lentils 500 g,dry,4
+P0037,B0092,Baked beans 415 g,tinned,4
+P0038,B0066,Onions 1 kg,produce,6
+P0038,B0089,Wholemeal loaf,bakery,3
+P0038,B0069,Cheddar 200 g,dairy,3
+P0038,B0084,Chicken thighs 500 g,meat,2
+P0038,B0086,Beef mince 500 g,meat,1
+P0038,B0098,Porridge oats 500 g,dry,6
+P0038,B0101,Vegetable soup 400 g,tinned,6
+P0039,B0066,Onions 1 kg,produce,4
+P0039,B0089,Wholemeal loaf,bakery,2
+P0039,B0086,Beef mince 500 g,meat,2
+P0039,B0098,Porridge oats 500 g,dry,4
+P0039,B0100,Baked beans 415 g,tinned,4
+P0040,B0066,Onions 1 kg,produce,4
+P0040,B0080,Potatoes 2 kg,produce,4
+P0040,B0089,Wholemeal loaf,bakery,4
+P0040,B0069,Cheddar 200 g,dairy,4
+P0040,B0086,Beef mince 500 g,meat,4
+P0040,B0098,Porridge oats 500 g,dry,6
+P0040,B0088,Red lentils 500 g,dry,2
+P0040,B0100,Baked beans 415 g,tinned,8
+P0041,B0080,Potatoes 2 kg,produce,12
+P0041,B0089,Wholemeal loaf,bakery,6
+P0041,B0069,Cheddar 200 g,dairy,6
+P0041,B0086,Beef mince 500 g,meat,1
+P0041,B0087,Rice 1 kg,dry,12
+P0041,B0078,Chickpeas 400 g,tinned,3
+P0041,B0094,Chopped tomatoes 400 g,tinned,9
+P0042,B0058,Onions 1 kg,produce,4
+P0042,B0089,Wholemeal loaf,bakery,2
+P0042,B0097,Milk 1 L,dairy,2
+P0042,B0087,Rice 1 kg,dry,2
+P0042,B0094,Chopped tomatoes 400 g,tinned,3
+P0042,B0102,Chickpeas 400 g,tinned,1
+P0043,B0058,Onions 1 kg,produce,4
+P0043,B0108,Wholemeal loaf,bakery,2
+P0043,B0097,Milk 1 L,dairy,2
+P0043,B0112,Rice 1 kg,dry,4
+P0043,B0111,Vegetable soup 400 g,tinned,4
+P0044,B0058,Onions 1 kg,produce,7
+P0044,B0106,Carrots 1 kg,produce,1
+P0044,B0108,Wholemeal loaf,bakery,4
+P0044,B0097,Milk 1 L,dairy,4
+P0044,B0112,Rice 1 kg,dry,4
+P0044,B0110,Red lentils 500 g,dry,4
+P0044,B0111,Vegetable soup 400 g,tinned,8
+P0045,B0106,Carrots 1 kg,produce,12
+P0045,B0108,Wholemeal loaf,bakery,6
+P0045,B0097,Milk 1 L,dairy,2
+P0045,B0015,Cheddar 200 g,dairy,4
+P0045,B0110,Red lentils 500 g,dry,8
+P0045,B0111,Vegetable soup 400 g,tinned,1
+P0045,B0102,Chickpeas 400 g,tinned,3
+P0045,B0083,Chopped tomatoes 400 g,tinned,8
+P0046,B0106,Carrots 1 kg,produce,2
+P0046,B0108,Wholemeal loaf,bakery,1
+P0046,B0015,Cheddar 200 g,dairy,1
+P0046,B0083,Chopped tomatoes 400 g,tinned,1
+P0046,B0003,Baked beans 415 g,tinned,1
+P0047,B0106,Carrots 1 kg,produce,4
+P0047,B0090,Onions 1 kg,produce,2
+P0047,B0108,Wholemeal loaf,bakery,3
+P0047,B0003,Baked beans 415 g,tinned,3
+P0047,B0062,Baked beans 415 g,tinned,3
+P0048,B0119,Apples 1 kg,produce,2
+P0048,B0108,Wholemeal loaf,bakery,1
+P0048,B0015,Cheddar 200 g,dairy,1
+P0048,B0117,Beef mince 500 g,meat,1
+P0048,B0121,Rice 1 kg,dry,2
+P0048,B0122,Chopped tomatoes 400 g,tinned,2
+P0049,B0119,Apples 1 kg,produce,10
+P0049,B0108,Wholemeal loaf,bakery,5
+P0049,B0015,Cheddar 200 g,dairy,5
+P0049,B0117,Beef mince 500 g,meat,5
+P0049,B0121,Rice 1 kg,dry,7
+P0049,B0120,Rice 1 kg,dry,3
+P0049,B0122,Chopped tomatoes 400 g,tinned,8
+P0049,B0113,Vegetable soup 400 g,tinned,2
+P0050,B0119,Apples 1 kg,produce,6
+P0050,B0108,Wholemeal loaf,bakery,3
+P0050,B0015,Cheddar 200 g,dairy,3
+P0050,B0120,Rice 1 kg,dry,6
+P0050,B0113,Vegetable soup 400 g,tinned,6
+P0051,B0119,Apples 1 kg,produce,4
+P0051,B0108,Wholemeal loaf,bakery,1
+P0051,B0118,Wholemeal loaf,bakery,1
+P0051,B0015,Cheddar 200 g,dairy,2
+P0051,B0117,Beef mince 500 g,meat,2
+P0051,B0120,Rice 1 kg,dry,4
+P0051,B0113,Vegetable soup 400 g,tinned,2
+P0051,B0115,Baked beans 415 g,tinned,2
+P0052,B0126,Bananas,produce,6
+P0052,B0118,Wholemeal loaf,bakery,3
+P0052,B0107,Milk 1 L,dairy,3
+P0052,B0117,Beef mince 500 g,meat,2
+P0052,B0129,Porridge oats 500 g,dry,6
+P0052,B0131,Chickpeas 400 g,tinned,6
+P0053,B0126,Bananas,produce,3
+P0053,B0119,Apples 1 kg,produce,1
+P0053,B0118,Wholemeal loaf,bakery,2
+P0053,B0129,Porridge oats 500 g,dry,4
+P0053,B0131,Chickpeas 400 g,tinned,4
+P0054,B0119,Apples 1 kg,produce,1
+P0054,B0090,Onions 1 kg,produce,7
+P0054,B0118,Wholemeal loaf,bakery,4
+P0054,B0107,Milk 1 L,dairy,4
+P0054,B0129,Porridge oats 500 g,dry,2
+P0054,B0114,Rice 1 kg,dry,6
+P0054,B0131,Chickpeas 400 g,tinned,1
+P0054,B0115,Baked beans 415 g,tinned,7
+P0055,B0090,Onions 1 kg,produce,12
+P0055,B0118,Wholemeal loaf,bakery,4
+P0055,B0128,Bread rolls 6 pack,bakery,2
+P0055,B0107,Milk 1 L,dairy,4
+P0055,B0026,Cheddar 200 g,dairy,2
+P0055,B0114,Rice 1 kg,dry,2
+P0055,B0115,Baked beans 415 g,tinned,4
+P0055,B0130,Vegetable soup 400 g,tinned,8
+P0056,B0090,Onions 1 kg,produce,2
+P0056,B0109,Onions 1 kg,produce,2
+P0056,B0128,Bread rolls 6 pack,bakery,2
+P0056,B0026,Cheddar 200 g,dairy,2
+P0056,B0130,Vegetable soup 400 g,tinned,2
+P0056,B0116,Chickpeas 400 g,tinned,2
+P0057,B0109,Onions 1 kg,produce,4
+P0057,B0128,Bread rolls 6 pack,bakery,2
+P0057,B0026,Cheddar 200 g,dairy,2
+P0057,B0132,Beef mince 500 g,meat,2
+P0057,B0136,Porridge oats 500 g,dry,4
+P0057,B0133,Baked beans 415 g,tinned,4
+P0058,B0109,Onions 1 kg,produce,8
+P0058,B0128,Bread rolls 6 pack,bakery,4
+P0058,B0026,Cheddar 200 g,dairy,4
+P0058,B0136,Porridge oats 500 g,dry,8
+P0058,B0133,Baked beans 415 g,tinned,6
+P0058,B0140,Baked beans 415 g,tinned,2
+P0059,B0109,Onions 1 kg,produce,3
+P0059,B0095,Onions 1 kg,produce,8
+P0059,B0105,Potatoes 2 kg,produce,1
+P0059,B0128,Bread rolls 6 pack,bakery,6
+P0059,B0026,Cheddar 200 g,dairy,4
+P0059,B0127,Milk 1 L,dairy,2
+P0059,B0132,Beef mince 500 g,meat,6
+P0059,B0136,Porridge oats 500 g,dry,4
+P0059,B0134,Rice 1 kg,dry,8
+P0059,B0140,Baked beans 415 g,tinned,3
+P0059,B0139,Baked beans 415 g,tinned,4
+P0059,B0141,Chickpeas 400 g,tinned,5
+P0060,B0105,Potatoes 2 kg,produce,2
+P0060,B0128,Bread rolls 6 pack,bakery,1
+P0060,B0127,Milk 1 L,dairy,1
+P0060,B0132,Beef mince 500 g,meat,1
+P0060,B0134,Rice 1 kg,dry,2
+P0060,B0141,Chickpeas 400 g,tinned,2
+P0061,B0105,Potatoes 2 kg,produce,6
+P0061,B0128,Bread rolls 6 pack,bakery,3
+P0061,B0134,Rice 1 kg,dry,2
+P0061,B0141,Chickpeas 400 g,tinned,2
+P0061,B0116,Chickpeas 400 g,tinned,4
+P0062,B0144,Carrots 1 kg,produce,2
+P0062,B0137,Wholemeal loaf,bakery,1
+P0062,B0127,Milk 1 L,dairy,1
+P0062,B0132,Beef mince 500 g,meat,1
+P0062,B0150,Pasta 500 g,dry,2
+P0062,B0149,Vegetable soup 400 g,tinned,2
+P0063,B0144,Carrots 1 kg,produce,10
+P0063,B0137,Wholemeal loaf,bakery,5
+P0063,B0127,Milk 1 L,dairy,5
+P0063,B0132,Beef mince 500 g,meat,4
+P0063,B0143,Chicken thighs 500 g,meat,1
+P0063,B0150,Pasta 500 g,dry,4
+P0063,B0149,Vegetable soup 400 g,tinned,10
+P0064,B0144,Carrots 1 kg,produce,5
+P0064,B0146,Apples 1 kg,produce,1
+P0064,B0137,Wholemeal loaf,bakery,3
+P0064,B0127,Milk 1 L,dairy,3
+P0064,B0151,Chickpeas 400 g,tinned,6
+P0065,B0146,Apples 1 kg,produce,4
+P0065,B0137,Wholemeal loaf,bakery,2
+P0065,B0127,Milk 1 L,dairy,2
+P0065,B0143,Chicken thighs 500 g,meat,2
+P0065,B0151,Chickpeas 400 g,tinned,1
+P0065,B0145,Baked beans 415 g,tinned,3
+P0066,B0155,Bananas,produce,6
+P0066,B0147,Wholemeal loaf,bakery,3
+P0066,B0049,Cheddar 200 g,dairy,3
+P0066,B0143,Chicken thighs 500 g,meat,3
+P0066,B0160,Red lentils 500 g,dry,6
+P0066,B0154,Chickpeas 400 g,tinned,6
+P0067,B0155,Bananas,produce,4
+P0067,B0147,Wholemeal loaf,bakery,2
+P0067,B0143,Chicken thighs 500 g,meat,2
+P0067,B0160,Red lentils 500 g,dry,2
+P0067,B0154,Chickpeas 400 g,tinned,2
+P0067,B0152,Chickpeas 400 g,tinned,2
+P0068,B0146,Apples 1 kg,produce,8
+P0068,B0147,Wholemeal loaf,bakery,4
+P0068,B0049,Cheddar 200 g,dairy,4
+P0068,B0143,Chicken thighs 500 g,meat,4
+P0068,B0152,Chickpeas 400 g,tinned,7
+P0068,B0158,Vegetable soup 400 g,tinned,1
+P0069,B0146,Apples 1 kg,produce,7
+P0069,B0105,Potatoes 2 kg,produce,5
+P0069,B0147,Wholemeal loaf,bakery,6
+P0069,B0049,Cheddar 200 g,dairy,1
+P0069,B0124,Natural yoghurt 500 g,dairy,5
+P0069,B0143,Chicken thighs 500 g,meat,4
+P0069,B0158,Vegetable soup 400 g,tinned,8
+P0069,B0159,Chopped tomatoes 400 g,tinned,4
+P0070,B0105,Potatoes 2 kg,produce,4
+P0070,B0147,Wholemeal loaf,bakery,2
+P0070,B0124,Natural yoghurt 500 g,dairy,2
+P0070,B0159,Chopped tomatoes 400 g,tinned,2
+P0070,B0156,Chickpeas 400 g,tinned,2
+P0071,B0105,Potatoes 2 kg,produce,1
+P0071,B0135,Apples 1 kg,produce,3
+P0071,B0166,Bread rolls 6 pack,bakery,2
+P0071,B0059,Cheddar 200 g,dairy,2
+P0071,B0161,Rice 1 kg,dry,4
+P0071,B0169,Chopped tomatoes 400 g,tinned,4
+P0072,B0135,Apples 1 kg,produce,8
+P0072,B0166,Bread rolls 6 pack,bakery,4
+P0072,B0059,Cheddar 200 g,dairy,4
+P0072,B0161,Rice 1 kg,dry,8
+P0072,B0170,Chickpeas 400 g,tinned,8
+P0073,B0135,Apples 1 kg,produce,1
+P0073,B0148,Apples 1 kg,produce,11
+P0073,B0166,Bread rolls 6 pack,bakery,6
+P0073,B0059,Cheddar 200 g,dairy,6
+P0073,B0168,Porridge oats 500 g,dry,12
+P0073,B0170,Chickpeas 400 g,tinned,2
+P0073,B0162,Baked beans 415 g,tinned,10
+P0074,B0148,Apples 1 kg,produce,2
+P0074,B0166,Bread rolls 6 pack,bakery,1
+P0074,B0059,Cheddar 200 g,dairy,1
+P0074,B0162,Baked beans 415 g,tinned,1
+P0074,B0163,Chopped tomatoes 400 g,tinned,1
+P0075,B0148,Apples 1 kg,produce,6
+P0075,B0166,Bread rolls 6 pack,bakery,3
+P0075,B0163,Chopped tomatoes 400 g,tinned,6
+P0076,B0148,Apples 1 kg,produce,2
+P0076,B0166,Bread rolls 6 pack,bakery,1
+P0076,B0059,Cheddar 200 g,dairy,1
+P0076,B0179,Pasta 500 g,dry,2
+P0076,B0175,Chickpeas 400 g,tinned,2
+P0077,B0148,Apples 1 kg,produce,8
+P0077,B0167,Carrots 1 kg,produce,2
+P0077,B0166,Bread rolls 6 pack,bakery,5
+P0077,B0059,Cheddar 200 g,dairy,5
+P0077,B0179,Pasta 500 g,dry,10
+P0077,B0175,Chickpeas 400 g,tinned,8
+P0077,B0174,Chickpeas 400 g,tinned,2
+P0078,B0167,Carrots 1 kg,produce,6
+P0078,B0166,Bread rolls 6 pack,bakery,2
+P0078,B0176,Wholemeal loaf,bakery,1
+P0078,B0059,Cheddar 200 g,dairy,1
+P0078,B0076,Cheddar 200 g,dairy,2
+P0078,B0179,Pasta 500 g,dry,2
+P0078,B0180,Red lentils 500 g,dry,4
+P0078,B0174,Chickpeas 400 g,tinned,6
+P0079,B0167,Carrots 1 kg,produce,4
+P0079,B0176,Wholemeal loaf,bakery,2
+P0079,B0076,Cheddar 200 g,dairy,2
+P0079,B0180,Red lentils 500 g,dry,4
+P0079,B0174,Chickpeas 400 g,tinned,4
+P0080,B0167,Carrots 1 kg,produce,6
+P0080,B0176,Wholemeal loaf,bakery,3
+P0080,B0104,Cheddar 200 g,dairy,3
+P0080,B0181,Pasta 500 g,dry,6
+P0080,B0182,Vegetable soup 400 g,tinned,6
+P0081,B0167,Carrots 1 kg,produce,4
+P0081,B0176,Wholemeal loaf,bakery,2
+P0081,B0181,Pasta 500 g,dry,4
+P0081,B0182,Vegetable soup 400 g,tinned,4
+P0082,B0167,Carrots 1 kg,produce,8
+P0082,B0176,Wholemeal loaf,bakery,4
+P0082,B0104,Cheddar 200 g,dairy,4
+P0082,B0181,Pasta 500 g,dry,1
+P0082,B0189,Red lentils 500 g,dry,7
+P0082,B0182,Vegetable soup 400 g,tinned,5
+P0082,B0174,Chickpeas 400 g,tinned,3
+P0083,B0167,Carrots 1 kg,produce,2
+P0083,B0103,Onions 1 kg,produce,10
+P0083,B0176,Wholemeal loaf,bakery,6
+P0083,B0104,Cheddar 200 g,dairy,2
+P0083,B0185,Milk 1 L,dairy,4
+P0083,B0189,Red lentils 500 g,dry,2
+P0083,B0187,Pasta 500 g,dry,10
+P0083,B0174,Chickpeas 400 g,tinned,2
+P0083,B0188,Chickpeas 400 g,tinned,7
+P0083,B0163,Chopped tomatoes 400 g,tinned,2
+P0083,B0184,Chopped tomatoes 400 g,tinned,1
+P0084,B0103,Onions 1 kg,produce,4
+P0084,B0176,Wholemeal loaf,bakery,2
+P0084,B0185,Milk 1 L,dairy,2
+P0084,B0187,Pasta 500 g,dry,4
+P0084,B0184,Chopped tomatoes 400 g,tinned,4

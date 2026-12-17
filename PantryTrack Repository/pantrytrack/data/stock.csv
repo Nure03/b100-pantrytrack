@@ -1,0 +1,29 @@
+batch_id,item,category,quantity,expiry,date_type,donor_id,received
+B0062,Baked beans 415 g,tinned,11,2028-07-19,best-before,D004,2026-12-09
+B0103,Onions 1 kg,produce,6,2027-01-10,best-before,D001,2026-12-21
+B0116,Chickpeas 400 g,tinned,2,2028-07-03,best-before,D001,2026-12-23
+B0123,Onions 1 kg,produce,18,2027-01-12,best-before,D001,2026-12-25
+B0125,Cheddar 200 g,dairy,11,2027-01-24,use-by,D001,2026-12-25
+B0138,Potatoes 2 kg,produce,33,2027-01-11,best-before,D003,2026-12-28
+B0142,Apples 1 kg,produce,19,2027-01-12,best-before,D001,2026-12-30
+B0145,Baked beans 415 g,tinned,12,2028-05-30,best-before,D001,2026-12-30
+B0153,Baked beans 415 g,tinned,18,2028-07-18,best-before,D001,2027-01-01
+B0156,Chickpeas 400 g,tinned,16,2028-05-27,best-before,D001,2027-01-01
+B0164,Vegetable soup 400 g,tinned,17,2028-04-22,best-before,D001,2027-01-04
+B0165,Cheddar 200 g,dairy,17,2027-02-03,use-by,D001,2027-01-04
+B0171,Chickpeas 400 g,tinned,11,2028-07-15,best-before,D001,2027-01-06
+B0172,Bananas,produce,16,2027-01-10,best-before,D001,2027-01-06
+B0173,Potatoes 2 kg,produce,14,2027-01-26,best-before,D001,2027-01-06
+B0176,Wholemeal loaf,bakery,3,2027-01-09,best-before,D002,2027-01-06
+B0177,Carrots 1 kg,produce,32,2027-01-13,best-before,D003,2027-01-06
+B0178,Chickpeas 400 g,tinned,6,2028-05-18,best-before,D004,2027-01-06
+B0180,Red lentils 500 g,dry,5,2028-01-29,best-before,D004,2027-01-06
+B0183,Rice 1 kg,dry,10,2027-08-22,best-before,D001,2027-01-08
+B0184,Chopped tomatoes 400 g,tinned,3,2028-04-19,best-before,D001,2027-01-08
+B0185,Milk 1 L,dairy,11,2027-01-14,use-by,D001,2027-01-08
+B0186,Bread rolls 6 pack,bakery,19,2027-01-09,best-before,D002,2027-01-08
+B0190,Natural yoghurt 500 g,dairy,9,2027-01-11,use-by,D001,2027-01-08
+B0191,Vegetable soup 400 g,tinned,6,2026-12-10,best-before,D004,2027-01-08
+B0192,Pasta 500 g,dry,14,2026-12-28,best-before,D001,2027-01-08
+B0193,Chicken thighs 500 g,meat,4,2027-01-12,use-by,D001,2027-01-08
+B0194,Wholemeal loaf,bakery,12,2027-01-11,best-before,D002,2027-01-08
